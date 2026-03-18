@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools", "build"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "near-token-py"
+version = "0.1.0"
+description = "CRUD operations for NEAR tokens via FT standard"
+authors = [{name = "Your Name", email = "you@example.com"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["near-api-py>=2.0.0"]
+
+[project.optional-dependencies]
+test = ["pytest", "pytest-cov"]
+dev = ["pytest", "pytest-cov", "black", "isort"]
+
+[project.scripts]
+near-token-cli = "near_token_py.cli:main"
